@@ -54,4 +54,4 @@ Our team decided to work in sprints of 7 days with weekly meetings:
 ## User Experience
 ### Wire frame
 ![WireFrame](https://github.com/Chi-Quynh/Innovation-Project/blob/Document/doc/New%20Wireframe%201.png)
-# Visit the wiki for more!
+
